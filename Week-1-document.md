@@ -1,3 +1,5 @@
+Plan list of work needs to be done and time:
+
 front-end:
 (1) All-Scene Animations - Week 4
 (2) Characters(Self & enemy) Animations Week 4
